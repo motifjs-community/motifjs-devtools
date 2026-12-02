@@ -1,5 +1,9 @@
 # motifjs-devtools
 
+[![npm](https://img.shields.io/npm/v/@motifx-community/devtools?label=npm)](https://www.npmjs.com/package/@motifx-community/devtools)
+[![CI](https://github.com/motifjs-community/motifjs-devtools/actions/workflows/ci.yml/badge.svg)](https://github.com/motifjs-community/motifjs-devtools/actions/workflows/ci.yml)
+[![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 `motifjs-devtools` is a developer tools panel for **MotifJS** (`@motifx/core`), the fine-grained reactive UI framework without a virtual DOM.
 
 > **Status:** early release. It needs `@motifx/core` 1.2.0-rc.6 or later (devtools contract version 1); windows, the page layer and the documents of the app need a core with contract version 2; the panels of packages need a core whose contract has `readExtensionPanels` (1.2.0-rc.24 or later).
