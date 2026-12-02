@@ -4,6 +4,13 @@ All notable changes to this package are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.5.2] - 2026-12-02
+
+### Changed
+
+- The panel and the extension are built with MotifJS 1.2.0-rc.32. The extension in the stores comes from 0.5.0 and
+  brings the `held` mark of 0.5.1 with it.
+
 ## [0.5.1] - 2026-11-09
 
 ### Added

@@ -1,6 +1,6 @@
 {
   "name": "@motifx-community/devtools",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Developer tools for inspecting MotifJS (@motifx/core) apps",
   "keywords": [
     "motifjs",
