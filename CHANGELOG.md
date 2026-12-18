@@ -4,6 +4,12 @@ All notable changes to this package are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.5.3] - 2026-12-18
+
+### Changed
+
+- Needs `@motifx/core` 2.0.0. The panel and the extension are built with MotifJS 2.0.0.
+
 ## [0.5.2] - 2026-12-02
 
 ### Changed
